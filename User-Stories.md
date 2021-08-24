@@ -115,4 +115,207 @@ As a User, I would like to see at least basic styling on the signup and login fo
 **Acceptance Criteria**
 - [ ] Sign up and Login forms have been styled appropriately.
 
+***
+
+***Create Questions***
+
+**User Story**
+As a User, I would like to be able to ask the AskPeeps community questions so that I can later receive responses.
+
+**Acceptance Criteria**
+- [ ] The user can open their questions tab
+- [ ] The user can write a question
+- [ ] The user can submit their question
+
+***Edit Questions***
+
+**User Story**
+As a User, I would like to be able to edit my question so that if I make a mistake or would like to add to or redact from my question I can.
+
+**Acceptance Criteria**
+- [ ] the user can click an edit button
+- [ ] the user can see the old text
+- [ ] the user can alter the text
+- [ ] the user can submit the altered text
+- [ ] the user can cancel the edit
+
+***Read Questions***
+
+**User Story**
+As a User, I would like to be able to see a question feed on the main page, so that I may see other user's questions.
+
+**Acceptance Criteria**
+- [ ] the user can view questions in a scroll feed
+
+***Delete Questions***
+
+**User Story**
+As a User, I would like to be able to delete my question, so that the question no longer populates the questions feed.
+
+**Acceptance Criteria**
+- [ ] the user can click a delete button
+- [ ] the user will be prompted to confirm
+- [ ] the question will no longer exist
+
+***Mark as Answered, Questions***
+
+**User Story**
+As aa User, I would like to be able to mark a question as answered, so that I can keep track of questions that are answered to my liking, and those that have not yet been answered to my liking.
+
+**Acceptance Criteria**
+- [ ] the user will have an answered button
+- [ ] the users question will change status
+
+***
+
+***Create Responses***
+
+**User Story**
+As a User, I would like to respond to other peoples questions, so that I may share my input and opinion.
+
+**Acceptance Criteria**
+- [ ] the user will click a respond button
+- [ ] the user will add a response
+- [ ] the user will submit their response
+- [ ] the user can cancel their response
+
+***Edit Responses***
+
+**User Story**
+As a User, I would like to be able to edit my response, so that if I make a mistake or would like to add to or redact from my response I can.
+
+**Acceptance Criteria**
+- [ ] the user can click an edit button
+- [ ] the user can see the old text
+- [ ] the user can alter the text
+- [ ] the user can submit the altered text
+- [ ] the user can cancel the edit
+
+***Read Responses***
+
+**User Story**
+As a User, I would like to be able to see a response feed on each question on the main page, so that I may see other user's responses.
+
+**Acceptance Criteria**
+- [ ] the user can view responses in a scroll feed
+
+***Delete Responses***
+
+**User Story**
+As a User, I would like to be able to delete my response, so that the response no longer populates the responses feed on a question.
+
+**Acceptance Criteria**
+- [ ] the user can click a delete button
+- [ ] the user will be prompted to confirm
+- [ ] the response will no longer exist
+
+***
+
+# Bonus User Stories
+
+***Search***
+
+**User Story**
+As a User, I would like to be able to search for other questions, so that I may find answers to a question I may have.
+
+**Acceptance Criteria**
+- [ ] the user can type in a search bar
+- [ ] the user will see questions related to the search
+
+***
+
+***Add Flags***
+
+**User Story**
+As a User, I would like to be able to flag questions and responses, so that I may mark content as inappropriate or inaccurate.
+
+**Acceptance Criteria**
+- [ ] the user will click a flag button
+- [ ] the user will choose between inaccurate or inappropriate
+- [ ] the user will see that content as flagged
+
+***Read Flags***
+
+**User Story**
+As a User, I would like to be able to see flagged content, so that I may be aware of validity or decency
+
+**Acceptance Criteria**
+- [ ] the user can see that a question/response is flagged
+
+
+***Remove Flags***
+
+**User Story**
+As a User, I would like to be able to remove my flag, so that if I make a mistake or change my mind I can remove my flag.
+
+**Acceptance Criteria**
+- [ ] the user will click the flag button
+- [ ] the user will be prompted to confirm
+
+***
+
+***Add Votes***
+
+**User Story**
+As a User, I would like to be able to Yes vote or No vote a question or response, so that I may add to or detract from the popularity of the content.
+
+**Acceptance Criteria**
+- [ ] the user can click a yes vote
+- [ ] the user can click a no vote
+
+***Read Votes***
+
+**User Story**
+As a User, I would like to be able to see the popularity of a question or response, so that I may know how many people have seen the content and responded to that content.
+
+**Acceptance Criteria**
+- [ ] the user will see the number of yes votes
+- [ ) the user will see the number of no votes
+
+***Remove Votes***
+
+**User Story**
+As a User, I would like to be able to remove my vote, so that if I made a mistake or no longer feel one way or the other about the content I can remove my vote.
+
+**Acceptance Criteria**
+- [ ] the user can click the vote
+- [ ] the users vote disappears
+
+***
+
+***Add Tags***
+
+**User Story**
+As a User, I would like to be able to add tags to questions, so that I can others may more easily search certain categories of questions.
+
+**Acceptance Criteria**
+- [ ] the user can click the tag button
+- [ ] the user can add a tag word
+- [ ] the user can submit their tag
+- [ ] the user can add multiple tags
+- [ ] the user can confirm the tag submission
+
+***Read Tags***
+
+**User Story**
+As a User, I would like to be able to search questions by tags, so that I may more easily find categorical content.
+
+**Acceptance Criteria**
+- [ ] the user can search a tag
+- [ ) the user will see questions pertaining to that tag
+
+***Remove Tags***
+
+**User Story**
+As a User, I would like to be able to remove my tag(s), so that if I make a mistake I can correct it.
+
+**Acceptance Criteria**
+- [ ] the user can click on a question's tags
+- [ ] the user can remove a tag
+- [ ] the tag will disapeare unless another user had added the same tag
+
+***
+
+Other User Stoires to come.
+
 
