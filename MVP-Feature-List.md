@@ -41,6 +41,20 @@ Minimal Viable Product Feature List
 2. **Logged out Users** will:
     * be able to search uncensored content
 
+## Flags
+### Fifth Feature
+1. **Logged in Users** will:
+    * be able to flag questions or responses as inaccurate, inappropriate
+2. **Logged out Users** will:
+    * be able to see flags
+
+## Tags
+### Sixth Feature
+1. **Logged in Users** will:
+    * be able to tag questions for relevance for easier search
+2. **Logged out Users** will:
+    * be able to search uncensored content by tags
+
 ## Chat
 ### Fifth Feature
 1. **Logged in Users** will:
