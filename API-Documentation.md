@@ -4,6 +4,11 @@ This app uses the following API routes to dynamically update the page to create 
 
 ## Questions
 
+* Logged-in and Logged-out users can see a Question Feed where each Question has a Response Feed
+
+  * `GET /api/questions`
+  * `GET /api/questions/:id/responses`
+
 * A logged-in user may Ask, Update or Delete a Question, removing or updating it on/from the Question Feed without causing a refresh/redirect.
 
   * `POST /api/users/:id/questions/`
