@@ -44,7 +44,7 @@ As a User, I want to create an account so I can use the website.
 
 **Acceptance Criteria**
 - [ ] A link/button appears in the navigation for Sign Up (only when not already logged in)
-- [ ] When clicking the link/button the user is redirected to a sign up form modal.
+- [ ] When clicking the link/button the user is redirected to a sign up form page.
 - [ ] After filling out the form and clicking a Submit button an account is created.
 - [ ] A message is displayed to the user indicating that the account has been created. (optional)
 - [ ] The user is redirected to an appropriate page(determined by the developer)
@@ -59,7 +59,7 @@ As a User, I want to login with my previously created account so I can use the w
 
 **Acceptance Criteria**
 - [ ] A link/button appears in the navigation for Log In (only when not already logged in)
-- [ ] When clicking the link/button the user is redirected to a login form modal.
+- [ ] When clicking the link/button the user is redirected to a login form page.
 - [ ] After filling out the form with username and password and clicking a Login button the user is logged in.
 - [ ] A message is displayed to the user indicating that the user has successfully logged in(optional)
 - [ ] The user is redirected to an appropriate page(determined by the developer)
@@ -101,7 +101,7 @@ As a Project Manager, I can use a Demo Account so that I can use the application
 **Acceptance Criteria**
 - [ ] A link/button appears in the navigation form and/or Login Form titled “Demo Login”  (onlywhen logged out)
 - [ ] When clicking this button/link the user is automatically logged in as a Demo User (a previously created account for testing) without the need to fill out the signup/login form.
-- [ ] The user is redirected as if they successfully completed the Log In form..
+- [ ] The user is redirected as if they successfully completed the Log In form.
 
 ***
 
@@ -160,7 +160,7 @@ As a User, I would like to be able to delete my question, so that the question n
 ***Mark as Answered, Questions***
 
 **User Story**
-As aa User, I would like to be able to mark a question as answered, so that I can keep track of questions that are answered to my liking, and those that have not yet been answered to my liking.
+As a User, I would like to be able to mark a question as answered, so that I can keep track of questions that are answered to my liking, and those that have not yet been answered to my liking.
 
 **Acceptance Criteria**
 - [ ] the user will have an answered button
