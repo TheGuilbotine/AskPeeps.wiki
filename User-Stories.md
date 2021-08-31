@@ -302,7 +302,7 @@ As a User, I would like to be able to search questions by tags, so that I may mo
 
 **Acceptance Criteria**
 - [ ] the user can search a tag
-- [ ) the user will see questions pertaining to that tag
+- [ ] the user will see questions pertaining to that tag
 
 ***Remove Tags***
 
@@ -312,10 +312,10 @@ As a User, I would like to be able to remove my tag(s), so that if I make a mist
 **Acceptance Criteria**
 - [ ] the user can click on a question's tags
 - [ ] the user can remove a tag
-- [ ] the tag will disapeare unless another user had added the same tag
+- [ ] the tag will disappear unless another user had added the same tag
 
 ***
 
-Other User Stoires to come.
+Other User Stories to come.
 
 
